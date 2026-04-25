@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1><i class="fas fa-car"></i> Smart Parking System</h1>
+
+            <div class="input-group">
+                <input type="text" id="vehicle" placeholder="Enter Vehicle Number">
+            </div>
+
+            <div class="input-group">
+                <select id="type">
+                    <option value="student">🎓 Student</option>
+                    <option value="staff">👨‍🏫 Staff</option>
+                    <option value="emergency">🚑 Emergency</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button onclick="parkVehicle()" style="background-color     :green">Park Vehicle</button>
+                <button onclick="exitVehicle()" style="background-color          :red">Exit Vehicle</button>
+            </div>
+
+            <div id="message" class="message hidden"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

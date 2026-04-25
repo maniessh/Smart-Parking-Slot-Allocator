@@ -1,0 +1,143 @@
+/* 🌈 Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a6a);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 📦 Main Container */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* 🧾 Card UI */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* 🏷 Title */
+.card h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* 📥 Input Fields */
+.input-group {
+    margin: 15px 0;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #3a3a6a;
+    outline: none;
+    box-shadow: 0 0 5px rgba(58, 58, 106, 0.5);
+}
+
+/* 🔘 Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 🟢 Park Button */
+.park-btn {
+    background: #28a745;
+    color: white;
+}
+
+.park-btn:hover {
+    background: #218838;
+}
+
+/* 🔴 Exit Button */
+.exit-btn {
+    background: #dc3545;
+    color: white;
+}
+
+.exit-btn:hover {
+    background: #c82333;
+}
+
+/* 📢 Result Text */
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* 📱 Responsive */
+@media (max-width: 500px) {
+    .card {
+        padding: 20px;
+    }
+}
+
+/* 📢 Message Box */
+.message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+}
+
+/* Show animation */
+.message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Success */
+.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* Error */
+.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Loading */
+.loading {
+    background: #fff3cd;
+    color: #856404;
+}
+
+h1 i {
+    color: #28a745;
+    margin-right: 10px;
+}
